@@ -21,7 +21,7 @@ The Statapult Project for SE375 Gold Group was centered around determining the f
 # Problem Definition
 For this project we are studying the effects of different factors on the Statapult. Our goal distance was 55 inches and the experimental design we chose was a full factorial because it is able to 
 \
-Here's an example Table. 
+
 ##### Table 1. Factors and Low/High Settings
 
 |            | Low  | High |
@@ -36,7 +36,7 @@ Here's an example Table.
 \
 #######################################################################################
 # Project Goal
-yada yada yada
+
 \
 \
 #######################################################################################
