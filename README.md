@@ -2,7 +2,7 @@
 The Statapult Project for SE375 Gold Group was centered around determining the factors and their interactions between a catapult's hook, tension, and stop settings to reach a distance of 55 inches. 
 \
 \
-########################################################################################
+#######################################################################################
 # Table of Contents
 1. #### Problem Definition
 2. #### Project Goal
@@ -13,14 +13,13 @@ The Statapult Project for SE375 Gold Group was centered around determining the f
 7. #### Regression
 8. #### Regression Analysis
 9. #### Assumptions Check
-10. #### Conclusion and Recommendation :checkered_flag:
+10. #### Conclusion and Recommendation
+11. #### Acknowledgement of Assistance
 \
 \
-########################################################################################
+#######################################################################################
 # Problem Definition
-For this project we are studying the effects of different factors on the Statapult. Our goal distance was... 
-and the experimental design we chose was... 
-because...
+For this project we are studying the effects of different factors on the Statapult. Our goal distance was 55 inches and the experimental design we chose was a full factorial because it is able to 
 \
 Here's an example Table. 
 ##### Table 1. Factors and Low/High Settings
@@ -35,12 +34,12 @@ Here's an example Table.
 
 \
 \
-########################################################################################
+#######################################################################################
 # Project Goal
 yada yada yada
 \
 \
-########################################################################################
+#######################################################################################
 # Design
 We should make a list now. The list looks like this
 - Bullet 1
@@ -62,3 +61,27 @@ In this section, I want to present the boxplot visualization that I have in my o
 #####################################################################################
 # ANOVA
 The purpose of ANOVA is to... 
+
+\
+\
+#####################################################################################
+# Regression
+The purpose of ANOVA is to... 
+
+\
+\
+#####################################################################################
+# Assumption Check
+The purpose of ANOVA is to... 
+
+\
+\
+#####################################################################################
+# Conclusion
+The purpose of ANOVA is to... 
+
+\
+\
+#####################################################################################
+# Acknowledgement of Assistance
+
