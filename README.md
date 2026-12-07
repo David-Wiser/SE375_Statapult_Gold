@@ -4,8 +4,8 @@ The Statapult Project for SE375 Gold Group was centered around determining the f
 \
 ########################################################################################
 # Table of Contents
-1. #### Problem Definition :rocket:
-2. #### Project Goal :goal_net:
+1. #### Problem Definition
+2. #### Project Goal
 3. #### Design
 4. #### Data Inspection
 5. #### ANOVA
@@ -27,9 +27,9 @@ Here's an example Table.
 
 |            | Low  | High |
 |:-----------|:-----:|:----:|
-| **Stop**       | 1     | 4    |
-| **Tension**    | 4     | 3    |
-| **Hook**       | 4      | 2   |
+| **Stop**       | 1     | 2    |
+| **Tension**    | 1     | 2    |
+| **Hook**       | 1      | 5   |
 
 *Table 1 above represents the factors and their associated low and high settings on the statapult.*
 
