@@ -1,7 +1,5 @@
 # SE375_Statapult_Gold
-Statapult Project for SE375 Gold Group
-# SE375 Project Example
-The purpose of this document is to provide an example readme file for an SE375 Final Project. This is a short introduction paragraph.
+The Statapult Project for SE375 Gold Group was centered around determining the factors and their interactions between a catapult's hook, tension, and stop settings to reach a distance of 55 inches. 
 \
 \
 ########################################################################################
