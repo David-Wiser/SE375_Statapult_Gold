@@ -41,9 +41,11 @@ The goal of the project was to identify the factor's values that launched the pr
 \
 #######################################################################################
 # Design
-Our proposed experimental design is a 2^3 full factorial experiment examining three adjustable factors: stop angle, tension pin position, and hook position. We selected these factors based on our initial statistical analysis. The initial ANOVA results showed that tension and stop had the largest main effect sum squares, with values of 43,513 and 27,378. Although projectile type was statistically significant, it had the lowest sum of squares (6,309). Therefore, our group decided to hold projectile type constant using the smooth projectile and introduce hook position as our third factor
+Our proposed experimental design is a 2^3 full factorial experiment examining three adjustable factors: stop angle, tension pin position, and hook position. We selected these factors based on our initial statistical analysis. The initial ANOVA results showed that tension and stop had the largest main effect sum squares, with values of 43,513 and 27,378. Although projectile type was statistically significant, it had the lowest sum of squares (6,309). Therefore, our group decided to hold projectile type constant using the smooth projectile and introduce hook position as our third factor. This information was collected during the project proposal phase.
 
 The experiment will consist of eight treatment combinations with four replications, for a total of 32 observations. This design will allow us to independently estimate the main effects of stop angle, tension position, and hook position, as well as their interactions.
+
+For the experiments, CDT Nnadozie will conduct the change of settings and physically launch the projectile while CDT Wiser will identify where the ball lands and record its location.
 
 \
 #####################################################################################
@@ -81,22 +83,62 @@ The P-values for everything with the sole exception of stop:tension interaction 
 \
 #####################################################################################
 # Regression
-The purpose of regression analysis is to
+The purpose of regression analysis is to identify which factors present themselves in the regression equation. For this, the coefficients are as follows:
+
+| Variable                         | Coefficient |
+|----------------------------------|-------------|
+| (Intercept)                      | 67.21875    |
+| stop                        | 20.84375    |
+| tension                     | -7.65625    |
+| hook                        | -18.59375   |
+| stop_code:tension           | -0.53125    |
+| stop_code:hook              | -5.21875    |
+| tension_code:hook            | 1.90625     |
+| stop_code:tension_code:hook | 1.78125     |
+
+Since we are using -1 and +1 code, each represents half of the factorial effect. For example, since the stop coefficient is positive, moving stop from low to high increases the distance of the projectile.
 
 \
 \
 #####################################################################################
 # Assumption Check
-The
+The residuals data can be seen in the depiction below:
+<img width="882" height="471" alt="Screenshot 2026-12-06 232114" src="https://github.com/user-attachments/assets/04c388b3-f366-403a-8344-87aeac50a781" />
+
+This information allows us to see that the data is randomly scattered around zero on the residual, the points follow the Q-Q plot's diagonal, and the scale location holds a consistent spread.
+
+We also conducted the Shapiro-Wilk normality test which provided the following data:
+
+residuals(reg_model)
+
+W = 0.9774, p-value = 0.7212
+
+This very high p-value infers that there is insufficient evidence to suggest the data is not normal.
+
+This data presents the information that the data falls under correct assumptions.
 
 \
 \
 #####################################################################################
 # Conclusion
-The
+The data we collected procured the following data on how the interactions affected distance of the projectile.
 
+| Run | Stop | Tension | Hook | Observed |
+|-----|------|---------|------|----------|
+| 7   | high | low     | low  | 123.75   |
+| 5   | high | high    | low  | 100.00   |
+| 3   | high | low     | high | 68.75    |
+| 8   | low  | low     | low  | 67.00    |
+| 1   | high | high    | high | 59.75    |
+| 6   | low  | high    | low  | 52.50    |
+| 4   | low  | low     | high | 40.00    |
+| 2   | low  | high    | high | 26.00    |
+
+From this, we were able to gather confidence that the low high low combination would provide us with the most accuracy and precision to achieve the desired outcome of 55 inches. For the in class test, we achieved results of 82, 82, and 84 with an average of 82.67 and a distance from target of 27.67. The only thing that changed between the data collection and the target day data was the change in personnel. CDT Nnadozie shot the catapult for the data, but CDT Wiser shot the catapult for the target day and was unfamiliar with the settings required to launch the projectile as the recordings of the three factors were non-universal. In a future test, we would keep personnel the same and ensure proper vetting of the catapult to ensure success.
 \
 \
 #####################################################################################
 # Acknowledgement of Assistance
 ChatGPT. OpenAI. Assistance to the author. CDT Wiser utilized ChatGPT to help him draft code for creating more indepth analysis on ANOVA along with creating all of the other analysis (linear regression and tables for example) that helped identify all things that had a significant effect on the projectile. This assistance provided us the ability to go beyond our basic level of understanding. We also used it to create a table using the data collected, seen in the data tab. (https://chatgpt.com/share/6b163ce3-63c0-83e8-a7f3-2fe0707e027b). West Point, NY, 06DEC2026
+
+ChatGPT. OpenAI. Assistance to the author. CDT Wiser utilized ChatGPT to help him draft code for creating tables that were easily understandable in github coding using existing data from R-Studio. (https://chatgpt.com/share/6b16494e-5c38-83e9-bfdc-4b6d54b4347c). West Point, NY, 07DEC2026 
