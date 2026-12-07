@@ -142,3 +142,6 @@ From this, we were able to gather confidence that the low high low combination w
 ChatGPT. OpenAI. Assistance to the author. CDT Wiser utilized ChatGPT to help him draft code for creating more indepth analysis on ANOVA along with creating all of the other analysis (linear regression and tables for example) that helped identify all things that had a significant effect on the projectile. This assistance provided us the ability to go beyond our basic level of understanding. We also used it to create a table using the data collected, seen in the data tab. (https://chatgpt.com/share/6b163ce3-63c0-83e8-a7f3-2fe0707e027b). West Point, NY, 06DEC2026
 
 ChatGPT. OpenAI. Assistance to the author. CDT Wiser utilized ChatGPT to help him draft code for creating tables that were easily understandable in github coding using existing data from R-Studio. (https://chatgpt.com/share/6b16494e-5c38-83e9-bfdc-4b6d54b4347c). West Point, NY, 07DEC2026 
+
+ChatGPT. OpenAI. Assistance to the author. CDT Wiser utilized ChatGPT to help him draft a presentation that was professional using the README file as a basis of information. (https://chatgpt.com/share/6b16536f-5d9c-83e9-8ae0-c6508aa3d1cd). West Point, NY, 07DEC2026
+
